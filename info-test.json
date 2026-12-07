@@ -1,9 +1,9 @@
 {
-	"version": "0.7.1",
-	"package": "https://raw.githubusercontent.com/Okk1n/nb-assistant-releases/main/releases/nb-assistant-0.7.1.zip",
+	"version": "0.8.0",
+	"package": "https://raw.githubusercontent.com/Okk1n/nb-assistant-releases/main/releases/nb-assistant-0.8.0.zip",
 	"requires": "6.0",
 	"requires_php": "7.4",
 	"tested": "7.1",
-	"signature": "qE1twkMn2IByyBeW7bEGgRRPCqAIovRqbkBuhL2u7aUJ1aLX+3oFBcFNVS2yO4OWfIxLiJUf7FrkPwdNIUjYCw==",
+	"signature": "4w7bq4vll+38OsM1D1qxY25TduspYQM3spzlyOmQshFVUju7+GCxy5pTYuyWRw3DY9YDqu07YbmwfMBLdvj5BQ==",
 	"date": "2026-12-07"
 }
