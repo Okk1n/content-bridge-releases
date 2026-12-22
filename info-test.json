@@ -1,9 +1,9 @@
 {
-	"version": "0.13.5",
-	"package": "https://raw.githubusercontent.com/Okk1n/content-bridge-releases/main/releases/content-bridge-0.13.5.zip",
+	"version": "0.13.6",
+	"package": "https://raw.githubusercontent.com/Okk1n/content-bridge-releases/main/releases/content-bridge-0.13.6.zip",
 	"requires": "6.0",
 	"requires_php": "7.4",
 	"tested": "7.1",
-	"signature": "yjUKgU0Ue7Z3YrvjBZ8E+AoGbHmuReEMDxeGLWb5FjDUgCyHnYYBCRMpq9a53k9AS9sy1ERP1TKaFspMb7/DAQ==",
+	"signature": "x/2oQRROUCZBpQVDGRIyz4/3kkARo+seRn7kbBBN/VzeTEYe6sYTs6VraN4CgGpoPR401qsbkoEOw3iojmoaBA==",
 	"date": "2026-12-22"
 }
